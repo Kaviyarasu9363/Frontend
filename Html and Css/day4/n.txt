@@ -1,0 +1,3 @@
+<tr><td colspan="7 ">Holidays and Observance: 9: Raksha bandhan(Rakhi), 15: Independence Day ,</td></tr>
+<tr><td>15: Janmashitami (Smatra),15: Parsi New Year, 16: Janmashtami,</td></tr>
+<tr><td>27: Ganesh Chaturthi/Vinayaka Chaturthi</td></tr>

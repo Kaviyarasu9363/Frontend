@@ -1,0 +1,18 @@
+div{
+    font-size: 2rem;
+    font-family: sans-serif;
+    color: white;
+    background-color: red;
+    height: 50px;
+}
+img{
+    height: auto;
+    max-width: 1350px;;
+}
+h1{
+    font-size: 3rem;
+    font-family: sans-serif; 
+}
+p{
+    font: 1rem sans-serif;
+}

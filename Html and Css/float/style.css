@@ -1,0 +1,29 @@
+*{margin:0;box-sizing: border-box;}
+.d-flex{display: flex;}
+.w-50{width:50%;}
+.w-33{width:33.33%;}
+.w-25{width:25%;}
+.h-300{height: 300px;}
+.bg-red{background-color:lightgreen;}
+.bg-blue{background-color: lightblue;}
+.bg-yellow{background-color: yellow;}
+.bg-orange{background-color: orange;}
+.bg-pink{background-color:pink ;}
+.bg-green{background-color:green ;}
+.bg-purple{background-color:purple ;}
+.bg-brown{background-color:brown;}
+.bg-voilet{background-color: violet;}
+p{
+  font-size: 2rem;
+  font-family: sans-serif;
+  padding: 10px;
+}
+img{
+  height: 300px;
+width: 100%;
+}
+h2{
+  font-size: 3rem;
+  padding: 10px;
+}
+

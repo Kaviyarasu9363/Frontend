@@ -1,0 +1,13 @@
+.h-box{
+  max-width: 1400px;
+  height: 500px;
+  margin: 30px auto;
+  border:1px #555;
+  background-image:linear-gradient(to bottom left,rgb(169, 160, 247) 5% ,rgb(255, 255, 255)   95%);                                                                                                                                                                                                                                           .box-align{display: flex;
+flex-direction: row;}
+.w-75{width: 75%;}
+.w-25{width: 50%;}
+.image-size{
+  height: 450px;
+width:600px;}
+   

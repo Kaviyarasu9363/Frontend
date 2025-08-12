@@ -1,0 +1,22 @@
+.link{
+    padding:20px;
+    font-size: 2rem;
+       color:white;
+}
+h1{
+    font-size: 3rem;
+    font-family: sans-serif;
+}
+h2{
+    font-size: 3rem;
+    font-family: sans-serif;
+}
+body{
+    background-image: url('task.jpg');
+}
+input{
+    font-size: 2rem;
+}
+p{font-size: 1rem;
+  font-family: sans-serif;
+}

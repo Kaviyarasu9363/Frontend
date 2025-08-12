@@ -1,0 +1,147 @@
+.head{
+    position: fixed;
+    width: 100%;
+    padding: 20px;
+    margin-top:0 ;
+    background-color:whitesmoke;
+    font-size: 1.5rem;
+    font-family: sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.button1{
+    font-size: 1.5rem;
+    font-family: sans-serif;
+}
+.space{
+    justify-content: space-evenly;
+}
+.d-flex{
+    display: flex;
+}
+button{
+    border-radius: 20px;
+    font-size: 1rem;
+    color: blue;
+    border-color: blue;
+}
+h1{
+    font-size: 5rem;
+    text-align: center;
+    font-family:sans-serif;
+}
+.one{
+    background-image: linear-gradient(to right,blue,red);
+    background-clip: text;
+    color: transparent;
+}
+p{
+    font-size: 2rem;
+    text-align: center;
+    font-family: sans-serif;
+}
+.button2{
+    border-radius: 40px;
+    padding: 20px;
+    font-size: 1.5rem;
+    color:white;
+    background-color: blue;
+    display: block;
+    margin: 0 auto;
+}
+.p1{
+    font-size: 1rem;
+}
+img{
+    display: block;
+    height: 600px;
+    width: 80%;
+    margin-left: auto;
+    margin-right:auto;
+
+}
+h2{
+    text-align: center;
+    font-size: 4rem;
+    font-family: sans-serif;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    max-width:1400px;
+    margin: auto;
+    height: 500px;
+    background: linear-gradient(to bottom left,rgb(169, 160, 247) 5% ,rgb(255, 255, 255)   95%);
+    border-radius: 30px;
+    justify-content: space-between;
+}
+h3{
+    font-size: 2rem;
+    font-family: sans-serif;
+    padding-top: 20px;
+}
+.p2{
+    font-size: 1.2rem;
+    font-family: sans-serif;
+    color: rgba(0, 0, 0, 0.377);
+    text-align: left;
+
+}
+.but-div{
+    padding-top: 150px;
+}
+.button3{
+    border-radius: 40px;
+    padding: 10px;
+    font-size: 1.5rem;
+    color:white;
+    background-color: blue;
+}
+.img2{
+    width: 600px;
+    height: 450px;
+}
+.main1{
+    font-size: 2rem;
+    font-family: sans-serif;
+    max-width:1400px;
+    margin: auto;
+    height: 300px;
+    border-radius: 30px;
+    }
+.head1{
+    font-size: 1rem;
+    font-family: sans-serif
+}    
+.vid{
+    height:700px;
+    max-width:700px;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+.div-vid{
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 20px;
+}
+
+.vid3{
+    height:700px;
+    width: 1500px;
+    margin-left: 100px;
+}
+.img-div1{
+     background: linear-gradient(to bottom left,rgb(169, 160, 247) 5% ,rgb(255, 255, 255)   95%);
+     height: 700px;
+     max-width: 700px;
+     display: flex;
+     flex-direction: row;
+}
+.img-div2{
+    background-color: black;
+    height: 700px;
+    max-width: 700px;
+    display: flex;
+    flex-direction: row;
+}
